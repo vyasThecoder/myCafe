@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>myCafe</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-black text-white overflow-x-hidden">
+    <!-- Navbar -->
+    <nav
+      class="fixed top-0 left-0 w-full z-50 bg-black/70 backdrop-blur-md border-b border-yellow-400/20"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-2xl font-black tracking-wide">
+          my<span class="text-yellow-400">Cafe</span>
+        </h1>
+
+        <div class="hidden md:flex gap-8 font-semibold">
+          <a href="#home" class="hover:text-yellow-400 duration-300">Home</a>
+          <a href="#about" class="hover:text-yellow-400 duration-300">About</a>
+          <a href="#menu" class="hover:text-yellow-400 duration-300">Menu</a>
+          <a href="#gallery" class="hover:text-yellow-400 duration-300"
+            >Gallery</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      id="home"
+      class="hero-bg min-h-screen flex items-center px-6 lg:px-16 pt-24"
+    >
+      <div
+        class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 items-center w-full"
+      >
+        <div>
+          <p class="uppercase tracking-[8px] text-yellow-400 text-sm mb-4">
+            Demo Trending Cafe
+          </p>
+
+          <h1 class="text-5xl md:text-7xl font-black leading-tight mb-6">
+            Trending <span class="text-yellow-400">Coffee</span>
+          </h1>
+
+          <p class="text-gray-300 text-lg leading-relaxed mb-8 max-w-xl">
+            Delicious pizzas, loaded fries, creamy pasta and amazing cafe vibes.
+            One of the coolest hangout spots in Demo.
+          </p>
+
+          <div class="flex flex-wrap gap-4">
+            <button
+              class="exploreMenuBtn bg-yellow-400 text-black px-8 py-4 rounded-2xl font-bold hover:scale-105 duration-300"
+            >
+              Explore Menu
+            </button>
+
+            <button
+              id="visitCafeBtn"
+              class="border border-yellow-400 px-8 py-4 rounded-2xl font-bold hover:bg-yellow-400 hover:text-black duration-300"
+            >
+              Visit Cafe
+            </button>
+          </div>
+        </div>
+
+        <div class="flex justify-center">
+          <img
+            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80"
+            class="rounded-[40px] shadow-2xl border border-yellow-400/20 h-[500px] object-cover"
+            alt="Cafe"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Modal -->
+    <section
+      id="locationSection"
+      class="fixed inset-0 bg-black/95 z-[120] overflow-y-auto hidden px-6 py-10"
+    >
+      <div class="max-w-6xl mx-auto">
+        <div class="flex items-center justify-between mb-10">
+          <h2 class="text-2xl md:text-3xl font-black">Visit myCafe</h2>
+
+          <button
+            id="closeLocationBtn"
+            class="bg-yellow-400 text-black px-6 py-3 rounded-xl font-bold hover:scale-105 duration-300"
+          >
+            Close
+          </button>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+          <div
+            class="bg-zinc-900 border border-yellow-400/20 rounded-[30px] p-8"
+          >
+            <p class="uppercase tracking-[6px] text-yellow-400 text-sm mb-4">
+              Cafe Location
+            </p>
+
+            <h3 class="text-3xl font-black mb-6">myCafe</h3>
+
+            <p class="text-gray-400 text-lg leading-relaxed mb-8">
+              Visit one of the coolest cafe spots for delicious food, premium
+              ambience and amazing vibes.
+            </p>
+
+            <div class="flex flex-wrap gap-4">
+              <a
+                href=""
+                target="_blank"
+                class="bg-yellow-400 text-black px-8 py-4 rounded-2xl font-bold hover:scale-105 duration-300 inline-block"
+              >
+                Open Map
+              </a>
+
+              <a
+                href="tel:+0000000000"
+                class="border border-yellow-400 px-8 py-4 rounded-2xl font-bold hover:bg-yellow-400 hover:text-black duration-300 inline-block"
+              >
+                Call Cafe
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="rounded-[30px] overflow-hidden border border-yellow-400/20 h-[450px]"
+          >
+            <iframe
+              src="https://www.google.com/maps?q=India&output=embed"
+              width="100%"
+              height="100%"
+              style="border: 0"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 px-6 lg:px-16 bg-zinc-950">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop"
+            class="rounded-[30px]"
+            alt="Interior"
+          />
+        </div>
+
+        <div>
+          <p class="uppercase tracking-[6px] text-yellow-400 text-sm mb-4">
+            About Cafe
+          </p>
+
+          <h2 class="text-4xl md:text-5xl font-black mb-6 leading-tight">
+            Modern Cafe Experience
+          </h2>
+
+          <p class="text-gray-400 text-lg leading-relaxed mb-8">
+            myCafe serves tasty fast food, cheesy pizzas, fries, burgers, pasta
+            and Chinese dishes in a stylish environment.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="py-24 px-6 lg:px-16">
+      <div class="text-center mb-16">
+        <p class="uppercase tracking-[6px] text-yellow-400 text-sm mb-4">
+          Popular Menu
+        </p>
+
+        <h2 class="text-2xl md:text-4xl font-black mb-6">Best Selling Items</h2>
+
+        <p class="text-gray-400 max-w-2xl mx-auto">
+          Taste the most loved dishes at Coffee Cafe.
+        </p>
+      </div>
+
+      <div
+        id="popularMenuContainer"
+        class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+      ></div>
+
+      <div class="flex justify-center mt-14">
+        <button
+          class="exploreMenuBtn bg-yellow-400 text-black px-10 py-4 rounded-2xl font-bold hover:scale-105 duration-300 shadow-2xl shadow-yellow-500/20"
+        >
+          Explore Full Menu
+        </button>
+      </div>
+    </section>
+
+    <!-- Full Menu Modal -->
+    <section
+      id="fullMenuSection"
+      class="fixed inset-0 bg-black/95 z-[100] overflow-y-auto hidden px-6 py-10"
+    >
+      <div class="max-w-7xl mx-auto">
+        <div class="flex items-center justify-between mb-12">
+          <h2 class="text-4xl md:text-6xl font-black">Full Menu</h2>
+
+          <button
+            id="closeMenuBtn"
+            class="bg-yellow-400 text-black px-6 py-3 rounded-xl font-bold hover:scale-105 duration-300"
+          >
+            Close
+          </button>
+        </div>
+
+        <div
+          id="menuContainer"
+          class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+        ></div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-24 px-6 lg:px-16 bg-zinc-950">
+      <div class="text-center mb-16">
+        <p class="uppercase tracking-[6px] text-yellow-400 text-sm mb-4">
+          Gallery
+        </p>
+
+        <h2 class="text-2xl md:text-4xl font-black">Cafe Moments</h2>
+      </div>
+
+      <div
+        id="gallerySection"
+        class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-6"
+      ></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-800 py-8 text-center text-gray-500">
+      © 2026 myCafe • Modern Cafe Website
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
